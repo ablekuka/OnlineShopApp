@@ -1,0 +1,26 @@
+﻿<Window x:Class="OnlineShopApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OnlineShopApp"
+        mc:Ignorable="d"
+        Title="Онлайн магазин" Height="650" Width="1000" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#2C3E50" Padding="15,0">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <TextBlock Text="ONLINE SHOP" Foreground="White" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,30,0"/>
+                <Button Content="1. Каталог товаров" Click="CatalogButton_Click" Padding="15,8" Margin="0,0,10,0" Background="#34495E" Foreground="White" BorderThickness="0" Cursor="Hand"/>
+                <Button Content="2. Корзина" Click="CartButton_Click" Padding="15,8" Margin="0,0,10,0" Background="#34495E" Foreground="White" BorderThickness="0" Cursor="Hand"/>
+                <Button Content="3. Оформление заказа" Click="CheckoutButton_Click" Padding="15,8" Background="#27AE60" Foreground="White" BorderThickness="0" Cursor="Hand"/>
+            </StackPanel>
+        </Border>
+
+        <Frame x:Name="MainFrame" Grid.Row="1" NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>
